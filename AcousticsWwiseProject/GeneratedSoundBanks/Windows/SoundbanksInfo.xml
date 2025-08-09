@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Windows" BasePlatform="Windows" SchemaVersion="11" SoundbankVersion="132">
+	<RootPaths>
+		<ProjectRoot>G:\dev\PackageTest\Unreal\AcousticsWwiseProject\</ProjectRoot>
+		<SourceFilesRoot>G:\dev\PackageTest\Unreal\AcousticsWwiseProject\.cache\Windows\</SourceFilesRoot>
+		<SoundBanksRoot>G:\dev\PackageTest\Unreal\AcousticsWwiseProject\GeneratedSoundBanks\Windows\</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>G:\dev\PackageTest\Unreal\AcousticsWwiseProject\GeneratedSoundBanks\Windows</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<StreamedFiles/>
+	<MediaFilesNotInAnyBank/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Language="SFX">
+			<ObjectPath>Init</ObjectPath>
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+		</SoundBank>
+		<SoundBank Id="1668691653" Language="SFX">
+			<ObjectPath>\SoundBanks\Default Work Unit\AcousticsGame</ObjectPath>
+			<ShortName>AcousticsGame</ShortName>
+			<Path>AcousticsGame.bnk</Path>
+			<IncludedEvents>
+				<Event Id="499983256" Name="Play_COMM_01" ObjectPath="\Events\Default Work Unit\Play_COMM_01"/>
+			</IncludedEvents>
+		</SoundBank>
+	</SoundBanks>
+</SoundBanksInfo>

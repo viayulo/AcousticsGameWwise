@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{824ECF7D-C917-4502-A973-88D7CED6BE12}" SchemaVersion="94">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{824ECF7D-C917-4502-A973-88D7CED6BE12}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Gun_Play" ID="{ED8C6C3F-1FA8-4BB6-ACC0-4804AF9FE32B}">
+					<ChildrenList>
+						<Action Name="" ID="{8CA79C60-CC6F-4B13-9C91-E540DB7CE3DE}" ShortID="303371062">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="DryGun" ID="{7C8B6A27-5190-4AFF-A8E5-02C095102D55}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="DemoSounds_Play" ID="{6DCE6D22-320C-46D7-98AB-6FAEB6123182}">
+					<ChildrenList>
+						<Action Name="" ID="{D4DDFB1E-3F3B-4B42-A7C0-895EDD0EA28F}" ShortID="11037280">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="DemoSoundsSequence" ID="{EC4740EC-3973-46B7-9504-4CB1FF39DC10}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="DemoSounds_ResetPlaylist" ID="{7B1D9BCA-C175-4DAF-BA5F-16CB82E70A79}">
+					<ChildrenList>
+						<Action Name="" ID="{4D3EFE9A-4256-4AB5-8F50-705B5B34577D}" ShortID="378727732">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="42"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="DemoSoundsSequence" ID="{EC4740EC-3973-46B7-9504-4CB1FF39DC10}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="DemoSounds_Stop" ID="{0256E139-24B2-4BF3-8BD1-EA2D183B2200}">
+					<ChildrenList>
+						<Action Name="" ID="{67A1B484-5B9B-4656-877D-4BE745F653D5}" ShortID="345263779">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="DemoSoundsSequence" ID="{EC4740EC-3973-46B7-9504-4CB1FF39DC10}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="DemoSounds_Pause" ID="{D7F0A15F-5C68-4B9A-B147-EC6065FAFA55}">
+					<ChildrenList>
+						<Action Name="" ID="{4BDE9E85-8F93-4590-9119-717A7BFEDA8F}" ShortID="810340043">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="7"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="DemoSoundsSequence" ID="{EC4740EC-3973-46B7-9504-4CB1FF39DC10}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="DemoSounds_Resume" ID="{462D0C02-514C-471A-BEA8-F53BB588E8CA}">
+					<ChildrenList>
+						<Action Name="" ID="{6D512488-1CC5-4983-803E-4646ABA16530}" ShortID="753767751">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="9"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="DemoSoundsSequence" ID="{EC4740EC-3973-46B7-9504-4CB1FF39DC10}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Birds_Play" ID="{BD40316B-B332-4FCD-BC5C-5C43E39F15DB}">
+					<ChildrenList>
+						<Action Name="" ID="{685EB5F6-AF57-4315-95CA-EA2E8F491FBD}" ShortID="203248708">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Birds" ID="{3E1280DC-D7C0-4429-AF32-6EEF7D87106A}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Ocean_Play" ID="{58786848-93F5-48C6-B5DC-D92883CCA698}">
+					<ChildrenList>
+						<Action Name="" ID="{DAC3873F-DE60-4406-BE46-C3E72CBAC336}" ShortID="829522674">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Ocean" ID="{303AC32B-C365-4376-A198-A2CF2FBDF6A5}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_RainDrips" ID="{FE91546C-44AB-4890-A156-8599B2222203}">
+					<ChildrenList>
+						<Action Name="" ID="{EFFE5489-66F3-4815-B38A-468A62DE6BEE}" ShortID="770919926">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="RainDrips" ID="{E069B05A-4885-4179-A776-151DFFE02E37}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_WindSnow" ID="{6B67340E-5E7A-4AE2-80CB-B91D23D68F6B}">
+					<ChildrenList>
+						<Action Name="" ID="{A04DF0BD-00AE-4A01-83A9-E9F3F0C80F32}" ShortID="670043659">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="WindSnow" ID="{BAEC5B1A-26D7-4B3D-B8A4-3401083AD6FF}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Seahawks_Play" ID="{2507707E-4A55-4975-A94F-823EB425F4C3}">
+					<ChildrenList>
+						<Action Name="" ID="{47B29DA9-BF36-4979-92C9-8B28999B71A6}" ShortID="604868869">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SeahawksSequence" ID="{0FFEF23B-4C5D-4CC1-8501-537E830FBDAF}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Seahawks_ResetPlaylist" ID="{9394CE77-C3B3-4C76-84FA-C863BB1F46CD}">
+					<ChildrenList>
+						<Action Name="" ID="{4CD90412-0128-418D-967D-3E33F0263D97}" ShortID="216263601">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="42"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="SeahawksSequence" ID="{0FFEF23B-4C5D-4CC1-8501-537E830FBDAF}" WorkUnitID="{6401B397-5B92-451F-A0F3-A206DD496FD7}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

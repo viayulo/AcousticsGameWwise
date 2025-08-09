@@ -1,0 +1,628 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{6401B397-5B92-451F-A0F3-A206DD496FD7}" SchemaVersion="94">
+	<AudioObjects>
+		<WorkUnit Name="Default Work Unit" ID="{6401B397-5B92-451F-A0F3-A206DD496FD7}" PersistMode="Standalone">
+			<ChildrenList>
+				<ActorMixer Name="Footsteps" ID="{5B74E9FA-4A68-41D6-B1CA-45AE1398CE8B}" ShortID="949216525">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="AttachableMixerInput">
+							<Custom>
+								<Effect Name="Project Acoustics Mixer (Attached)" ID="{74A799AF-89C9-408C-93EF-7A3E3047EB48}" ShortID="572962775" PluginName="AttachableMixerInput" CompanyID="275" PluginID="2" PluginType="3"/>
+							</Custom>
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Foley" ID="{67B7E33D-8DAF-49CC-834C-0E3C9162A1C2}" WorkUnitID="{39AC0F9F-771F-44B7-A600-77680D0D9D77}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Project Acoustics Bus" ID="{4BFBFA7A-010F-4FF1-8145-8F564424002D}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+						</Reference>
+						<Reference Name="UserAuxSend0">
+							<ObjectRef Name="Dry_Footsteps" ID="{F2B07FF3-D971-4BB0-B1C2-93A547103717}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+						</Reference>
+					</ReferenceList>
+				</ActorMixer>
+				<ActorMixer Name="Weapons" ID="{33A5FCB1-0E6F-45DA-A118-4C72EC9C5B30}" ShortID="359267618">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="AttachableMixerInput">
+							<Custom>
+								<Effect Name="Project Acoustics Mixer (Attached)" ID="{71EB9E45-37AA-4281-8817-0FE74E02FFCC}" ShortID="977448058" PluginName="AttachableMixerInput" CompanyID="275" PluginID="2" PluginType="3"/>
+							</Custom>
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Weapons" ID="{7A3692C1-7012-443F-8022-6745B7B8E250}" WorkUnitID="{39AC0F9F-771F-44B7-A600-77680D0D9D77}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Project Acoustics Bus" ID="{4BFBFA7A-010F-4FF1-8145-8F564424002D}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+						</Reference>
+						<Reference Name="UserAuxSend0">
+							<ObjectRef Name="Dry_Weapons" ID="{E3C17829-C783-425E-9BA8-58B7861BF71E}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="GunFireA1mix" ID="{9E03B8C4-3F86-40F4-A219-B4E3CF3FC40A}" ShortID="146497553">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="GunFireA1mix" ID="{9D0F2BF1-37D4-4596-9038-82E611A5E2F1}" ShortID="119193417">
+									<Language>SFX</Language>
+									<AudioFile>GunFireA1mix.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="GunFireA1mix" ID="{9D0F2BF1-37D4-4596-9038-82E611A5E2F1}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="GunFireA2mix" ID="{EFFFDD5A-65AE-49EA-B6E6-3ACF3BCCEEB8}" ShortID="911015466">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="GunFireA2mix" ID="{78478155-A19B-4969-B924-2AD07488AEDF}" ShortID="457853663">
+									<Language>SFX</Language>
+									<AudioFile>GunFireA2mix.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="GunFireA2mix" ID="{78478155-A19B-4969-B924-2AD07488AEDF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="DryGun" ID="{7C8B6A27-5190-4AFF-A8E5-02C095102D55}" ShortID="907243260">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="DryGun" ID="{AC2DA4F9-3717-49AF-B0B8-7B695F16423E}" ShortID="269817609">
+									<Language>SFX</Language>
+									<AudioFile>DryGun.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="DryGun" ID="{AC2DA4F9-3717-49AF-B0B8-7B695F16423E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<RandomSequenceContainer Name="SeahawksSequence" ID="{0FFEF23B-4C5D-4CC1-8501-537E830FBDAF}" ShortID="589158869">
+							<PropertyList>
+								<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="sea" ID="{A91F6A5E-F62B-4F98-81EF-01D583292FF5}" ShortID="233799324">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="AttachableMixerInput">
+											<Custom>
+												<Effect Name="Project Acoustics Mixer (Attached)" ID="{5B7D7E01-AF92-49F8-9E4B-22F40EEDFC85}" ShortID="141595813" PluginName="AttachableMixerInput" CompanyID="275" PluginID="2" PluginType="3"/>
+											</Custom>
+										</Reference>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Weapons" ID="{7A3692C1-7012-443F-8022-6745B7B8E250}" WorkUnitID="{39AC0F9F-771F-44B7-A600-77680D0D9D77}"/>
+										</Reference>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Project Acoustics Bus" ID="{4BFBFA7A-010F-4FF1-8145-8F564424002D}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+										<Reference Name="UserAuxSend0">
+											<ObjectRef Name="Dry_Weapons" ID="{E3C17829-C783-425E-9BA8-58B7861BF71E}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="sea" ID="{24E7BB03-61E9-4B81-9739-6A730AB0627E}" ShortID="120123929">
+											<Language>SFX</Language>
+											<AudioFile>sea.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="sea" ID="{24E7BB03-61E9-4B81-9739-6A730AB0627E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="hawks" ID="{E45FA062-E4B2-4584-9FDD-5278DE4BBD6F}" ShortID="906321442">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Attenuation">
+											<ObjectRef Name="Weapons" ID="{7A3692C1-7012-443F-8022-6745B7B8E250}" WorkUnitID="{39AC0F9F-771F-44B7-A600-77680D0D9D77}"/>
+										</Reference>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Project Acoustics Bus" ID="{4BFBFA7A-010F-4FF1-8145-8F564424002D}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+										<Reference Name="UserAuxSend0">
+											<ObjectRef Name="Dry_Weapons" ID="{E3C17829-C783-425E-9BA8-58B7861BF71E}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="hawks" ID="{339305F6-2AFE-4457-938E-138648425A0B}" ShortID="639913735">
+											<Language>SFX</Language>
+											<AudioFile>hawks.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="hawks" ID="{339305F6-2AFE-4457-938E-138648425A0B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<Playlist>
+								<ItemRef Name="sea" ID="{A91F6A5E-F62B-4F98-81EF-01D583292FF5}"/>
+								<ItemRef Name="hawks" ID="{E45FA062-E4B2-4584-9FDD-5278DE4BBD6F}"/>
+							</Playlist>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</ActorMixer>
+				<ActorMixer Name="DemoSounds" ID="{627CA896-3594-44FE-ACB9-D2CB37DBC7BD}" ShortID="923845356">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>6</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="AttachableMixerInput">
+							<Custom>
+								<Effect Name="Project Acoustics Mixer (Attached)" ID="{D3F271F3-9FBB-497A-BA59-D90E3D0E1C1F}" ShortID="346397276" PluginName="AttachableMixerInput" CompanyID="275" PluginID="2" PluginType="3"/>
+							</Custom>
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="DemoSoundsAttenuation" ID="{1F95703E-ACD5-40A5-B7AD-0371FF288A99}" WorkUnitID="{39AC0F9F-771F-44B7-A600-77680D0D9D77}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Project Acoustics Bus" ID="{4BFBFA7A-010F-4FF1-8145-8F564424002D}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+						</Reference>
+						<Reference Name="UserAuxSend0">
+							<ObjectRef Name="Dry_Speech" ID="{C25A9D8D-D8C5-4F89-A9D4-90BC4563CA34}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Voice" ID="{0D539DB2-4C46-4956-9D26-00FD9F200F34}" ShortID="207482076">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="Voice" ID="{4F462F0C-5942-4D5E-BC64-75C251F1579A}" ShortID="716835081">
+									<Language>SFX</Language>
+									<AudioFile>Voice.wav</AudioFile>
+									<ConvertedFileIDList>
+										<File Platform="Android" ID="304016728"/>
+									</ConvertedFileIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="Voice" ID="{4F462F0C-5942-4D5E-BC64-75C251F1579A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<RandomSequenceContainer Name="DemoSoundsSequence" ID="{EC4740EC-3973-46B7-9504-4CB1FF39DC10}" ShortID="58305469">
+							<PropertyList>
+								<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Drums_Analog" ID="{F7A21845-A2C8-4DFF-AE9C-23AD77E53941}" ShortID="975970104">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Drums_Analog" ID="{C954A2C9-BB23-480F-8C1A-917E3E708B2F}" ShortID="764109675">
+											<Language>SFX</Language>
+											<AudioFile>Drums_Analog.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Drums_Analog" ID="{C954A2C9-BB23-480F-8C1A-917E3E708B2F}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Drums_Electric" ID="{FB3B07E7-1196-4B18-B4E1-B65485052FCD}" ShortID="906775713">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Drums_Electric" ID="{D8697DAC-7909-4D66-862F-F406A0D579FD}" ShortID="871475714">
+											<Language>SFX</Language>
+											<AudioFile>Drums_Electric.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Drums_Electric" ID="{D8697DAC-7909-4D66-862F-F406A0D579FD}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Faucet_Cycle" ID="{468810FA-9C49-4765-ADC3-20CB6C4A7F07}" ShortID="333590839">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Faucet_Cycle" ID="{B92FC7EE-CC98-4BAE-99D4-08DB3B5E9333}" ShortID="805850582">
+											<Language>SFX</Language>
+											<AudioFile>Faucet_Cycle.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Faucet_Cycle" ID="{B92FC7EE-CC98-4BAE-99D4-08DB3B5E9333}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Impulse_PinkNoise" ID="{6FD59F52-0A31-452C-9471-8C06A844C1C9}" ShortID="1027955960">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Impulse_PinkNoise" ID="{27F6AC1C-14F3-4275-B5FB-502DB8CF8C5C}" ShortID="636959397">
+											<Language>SFX</Language>
+											<AudioFile>Impulse_PinkNoise.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Impulse_PinkNoise" ID="{27F6AC1C-14F3-4275-B5FB-502DB8CF8C5C}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Impulse_WhiteNoise" ID="{4BF1724D-E413-4EED-B4C5-236D13CB683C}" ShortID="491113492">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Impulse_WhiteNoise" ID="{03E859E0-42C2-4959-AB03-A3C200ED30F7}" ShortID="728043067">
+											<Language>SFX</Language>
+											<AudioFile>Impulse_WhiteNoise.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Impulse_WhiteNoise" ID="{03E859E0-42C2-4959-AB03-A3C200ED30F7}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Refrigerator_Cycle" ID="{4ACD5E10-831D-44CA-975D-3B3C5B617B17}" ShortID="657016759">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Refrigerator_Cycle" ID="{1DBAE684-E4D8-4981-B8E9-E942FCAC8A1B}" ShortID="864494179">
+											<Language>SFX</Language>
+											<AudioFile>Refrigerator_Cycle.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Refrigerator_Cycle" ID="{1DBAE684-E4D8-4981-B8E9-E942FCAC8A1B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Voice" ID="{46535EEE-9726-4A44-ADEE-C2B75DC5ABEF}" ShortID="611295331">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Voice" ID="{F651DA31-4BC7-4C42-A75A-933A196F2919}" ShortID="304016728">
+											<Language>SFX</Language>
+											<AudioFile>Voice.wav</AudioFile>
+											<ConvertedFileIDList>
+												<File Platform="Windows" ID="716835081"/>
+											</ConvertedFileIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Voice" ID="{F651DA31-4BC7-4C42-A75A-933A196F2919}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<Playlist>
+								<ItemRef Name="Voice" ID="{46535EEE-9726-4A44-ADEE-C2B75DC5ABEF}"/>
+								<ItemRef Name="Drums_Analog" ID="{F7A21845-A2C8-4DFF-AE9C-23AD77E53941}"/>
+								<ItemRef Name="Refrigerator_Cycle" ID="{4ACD5E10-831D-44CA-975D-3B3C5B617B17}"/>
+								<ItemRef Name="Drums_Electric" ID="{FB3B07E7-1196-4B18-B4E1-B65485052FCD}"/>
+								<ItemRef Name="Faucet_Cycle" ID="{468810FA-9C49-4765-ADC3-20CB6C4A7F07}"/>
+								<ItemRef Name="Impulse_PinkNoise" ID="{6FD59F52-0A31-452C-9471-8C06A844C1C9}"/>
+								<ItemRef Name="Impulse_WhiteNoise" ID="{4BF1724D-E413-4EED-B4C5-236D13CB683C}"/>
+							</Playlist>
+						</RandomSequenceContainer>
+					</ChildrenList>
+				</ActorMixer>
+				<ActorMixer Name="Ambiences" ID="{A7C4588B-0C72-44C4-9B6C-991D63014EAA}" ShortID="645828260">
+					<PropertyList>
+						<Property Name="3DSpatialization" Type="int16" Value="2"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="AttachableMixerInput">
+							<Custom>
+								<Effect Name="Project Acoustics Mixer (Attached)" ID="{EA109AA9-A4BF-464F-AE60-08E3E0208027}" ShortID="660915892" PluginName="AttachableMixerInput" CompanyID="275" PluginID="2" PluginType="3"/>
+							</Custom>
+						</Reference>
+						<Reference Name="Attenuation">
+							<ObjectRef Name="Ambiences" ID="{AEF63E81-7C82-4771-95C2-7EFCD07B8881}" WorkUnitID="{39AC0F9F-771F-44B7-A600-77680D0D9D77}"/>
+						</Reference>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Project Acoustics Bus" ID="{4BFBFA7A-010F-4FF1-8145-8F564424002D}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+						</Reference>
+						<Reference Name="UserAuxSend0">
+							<ObjectRef Name="Dry_Ambiences" ID="{C6090C00-CDAE-4011-968A-7EAC5843506E}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="Ocean" ID="{303AC32B-C365-4376-A198-A2CF2FBDF6A5}" ShortID="246585948">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="OverridePositioning" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-17</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="LargeSource" ID="{DAB03E70-D0CA-4F6D-AB37-B095A5CA9B3F}" WorkUnitID="{39AC0F9F-771F-44B7-A600-77680D0D9D77}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="CALM_OCEAN_WAVES_DISTANT_StereoEdit" ID="{09EA4B98-59F8-4276-AA9D-0A421F5DA2FF}" ShortID="786263288">
+									<Language>SFX</Language>
+									<AudioFile>CALM_OCEAN_WAVES_DISTANT_StereoEdit.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="CALM_OCEAN_WAVES_DISTANT_StereoEdit" ID="{09EA4B98-59F8-4276-AA9D-0A421F5DA2FF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="Birds" ID="{3E1280DC-D7C0-4429-AF32-6EEF7D87106A}" ShortID="534230146">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>-13</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="Ambiences" ID="{AEF63E81-7C82-4771-95C2-7EFCD07B8881}" WorkUnitID="{39AC0F9F-771F-44B7-A600-77680D0D9D77}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="MORNING_BIRDS_IN_FOREST_StereoEdit" ID="{AA715DB1-2DDF-445E-A3FA-CF4D665C169E}" ShortID="725851153">
+									<PropertyList>
+										<Property Name="VolumeOffset" Type="Real64">
+											<ValueList>
+												<Value>6</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>MORNING_BIRDS_IN_FOREST_StereoEdit.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="MORNING_BIRDS_IN_FOREST_StereoEdit" ID="{AA715DB1-2DDF-445E-A3FA-CF4D665C169E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<BlendContainer Name="RainDrips" ID="{E069B05A-4885-4179-A776-151DFFE02E37}" ShortID="1030076536">
+							<PropertyList>
+								<Property Name="Volume" Type="Real64">
+									<ValueList>
+										<Value>3</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="Water Drips" ID="{204EAE15-94A7-4122-A4B1-F7ECA561B275}" ShortID="897058223">
+									<PropertyList>
+										<Property Name="3DSpatialization" Type="int16" Value="2"/>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Project Acoustics Bus" ID="{4BFBFA7A-010F-4FF1-8145-8F564424002D}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+										<Reference Name="UserAuxSend0">
+											<ObjectRef Name="Dry_Speech" ID="{C25A9D8D-D8C5-4F89-A9D4-90BC4563CA34}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="WATER_drips" ID="{26F222DC-7FCB-4A51-867C-9222E8BE52B1}" ShortID="685775770">
+											<Language>SFX</Language>
+											<AudioFile>WATER_drips.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="WATER_drips" ID="{26F222DC-7FCB-4A51-867C-9222E8BE52B1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Rain On Rocks" ID="{DA83E8D9-E117-461C-81FB-6BA3C54CF3A9}" ShortID="62876511">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="Volume" Type="Real64">
+											<ValueList>
+												<Value>-96</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="Rain_On_Rocks" ID="{7D4CC462-EA0D-42A8-9BD2-53633C442F4D}" ShortID="851507821">
+											<Language>SFX</Language>
+											<AudioFile>Rain_On_Rocks.wav</AudioFile>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="Rain_On_Rocks" ID="{7D4CC462-EA0D-42A8-9BD2-53633C442F4D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</BlendContainer>
+						<Sound Name="WindSnow" ID="{BAEC5B1A-26D7-4B3D-B8A4-3401083AD6FF}" ShortID="477889984">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="OverridePositioning" Type="bool" Value="True"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<ObjectRef Name="LargeSource" ID="{DAB03E70-D0CA-4F6D-AB37-B095A5CA9B3F}" WorkUnitID="{39AC0F9F-771F-44B7-A600-77680D0D9D77}"/>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{C75B86B9-0A99-4D56-851A-10EC8F1DAEF2}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="WEATHER_wind_snow_loop_01" ID="{2F51ACF2-5DFF-4B47-861C-A2D0F7FEE59E}" ShortID="307564493">
+									<Language>SFX</Language>
+									<AudioFile>WEATHER_wind_snow_loop_01.wav</AudioFile>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="WEATHER_wind_snow_loop_01" ID="{2F51ACF2-5DFF-4B47-861C-A2D0F7FEE59E}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</ActorMixer>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

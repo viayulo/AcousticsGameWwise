@@ -1,0 +1,39 @@
+Event	ID	Name			Wwise Object Path	Notes
+	499983256	Play_COMM_01			\Default Work Unit\Play_COMM_01	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	129	MIDI note velocity			\MIDI note velocity	
+
+Modulator LFO	ID	Name			Wwise Object Path	Notes
+	110681797	Modulator LFO (Custom)				
+	219164186	Modulator LFO (Custom)				
+	241808407	Modulator LFO (Custom)				
+	312323839	Modulator LFO (Custom)				
+	331038923	Modulator LFO (Custom)				
+	549806345	Modulator LFO (Custom)				
+	706598659	Modulator LFO (Custom)				
+	745419177	Modulator LFO (Custom)				
+	828305166	Modulator LFO (Custom)				
+	829827508	Modulator LFO (Custom)				
+	863259089	Modulator LFO (Custom)				
+	880399666	Modulator LFO (Custom)				
+
+Modulator Envelope	ID	Name			Wwise Object Path	Notes
+	15291194	Modulator Envelope (Custom)				
+	225475509	Modulator Envelope (Custom)				
+	436601054	Modulator Envelope (Custom)				
+	459615511	Modulator Envelope (Custom)				
+	648336978	Modulator Envelope (Custom)				
+	806591406	Modulator Envelope (Custom)				
+	878058927	Modulator Envelope (Custom)				
+	884164405	Modulator Envelope (Custom)				
+	986508449	Modulator Envelope (Custom)				
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	194380300	COMM 01	Wwise Synth One		\Actor-Mixer Hierarchy\Default Work Unit\Speech\COMM 01\COMM 01	Audiokinetic Inc. All rights reserved. Content provided by Vincent Gagnon © 2014 Vincent Gagnon
+	209227866	COMM 01	Wwise Synth One		\Actor-Mixer Hierarchy\Default Work Unit\Weapons\COMM 01\COMM 01	Audiokinetic Inc. All rights reserved. Content provided by Vincent Gagnon © 2014 Vincent Gagnon
+	511021499	ALARM 01	Wwise Synth One		\Actor-Mixer Hierarchy\Default Work Unit\Weapons\ALARM 01\ALARM 01	Audiokinetic Inc. All rights reserved. Content provided by Vincent Gagnon © 2014 Vincent Gagnon
+	525997937	ALARM 01	Wwise Synth One		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps\ALARM 01\ALARM 01	Audiokinetic Inc. All rights reserved. Content provided by Vincent Gagnon © 2014 Vincent Gagnon
+	874649580	ALARM 01	Wwise Synth One		\Actor-Mixer Hierarchy\Default Work Unit\Speech\ALARM 01\ALARM 01	Audiokinetic Inc. All rights reserved. Content provided by Vincent Gagnon © 2014 Vincent Gagnon
+	931520157	COMM 01	Wwise Synth One		\Actor-Mixer Hierarchy\Default Work Unit\Footsteps\COMM 01\COMM 01	Audiokinetic Inc. All rights reserved. Content provided by Vincent Gagnon © 2014 Vincent Gagnon
+

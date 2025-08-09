@@ -1,0 +1,40 @@
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	504532776	Brick			\Factory Reflect Acoustic Textures\Textures\Brick	
+	513139656	Mountain			\Factory Reflect Acoustic Textures\Textures\Mountain	
+	841620460	Concrete			\Factory Reflect Acoustic Textures\Textures\Concrete	
+	1755085759	Wood_Deep			\Factory Reflect Acoustic Textures\Textures\Wood_Deep	
+	1873957695	Anechoic			\Factory Reflect Acoustic Textures\Textures\Anechoic	
+	1970351858	Fabric			\Factory Reflect Acoustic Textures\Textures\Fabric	
+	2058049674	Wood			\Factory Reflect Acoustic Textures\Textures\Wood	
+	2412606308	Carpet			\Factory Reflect Acoustic Textures\Textures\Carpet	
+	2637588553	Tile			\Factory Reflect Acoustic Textures\Textures\Tile	
+	2928161104	Curtains			\Factory Reflect Acoustic Textures\Textures\Curtains	
+	3195498748	Cork_Tiles			\Factory Reflect Acoustic Textures\Textures\Cork_Tiles	
+	3670307564	Drywall			\Factory Reflect Acoustic Textures\Textures\Drywall	
+	4168643977	Acoustic_Banner			\Factory Reflect Acoustic Textures\Textures\Acoustic_Banner	
+	4262522749	Wood_Bright			\Factory Reflect Acoustic Textures\Textures\Wood_Bright	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	381007214	Project Acoustics Bus			\Default Work Unit\Master Audio Bus\Reverb Mix\Project Acoustics Bus	
+	1467963052	Weapons			\Default Work Unit\Master Audio Bus\Dry Mix\Weapons	
+	2385628198	Footsteps			\Default Work Unit\Master Audio Bus\Dry Mix\Footsteps	
+	3019877091	Reverb Mix			\Default Work Unit\Master Audio Bus\Reverb Mix	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+	4023737650	Dry Mix			\Default Work Unit\Master Audio Bus\Dry Mix	
+	4245458931	Speech			\Default Work Unit\Master Audio Bus\Dry Mix\Speech	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	17995648	GlobalReverb			\Default Work Unit\Master Audio Bus\Reverb Mix\GlobalReverb	
+	1668756232	Dry_Footsteps			\Default Work Unit\Master Audio Bus\Dry Mix\Footsteps\Dry_Footsteps	
+	2036225445	Dry_Speech			\Default Work Unit\Master Audio Bus\Dry Mix\Speech\Dry_Speech	
+	3728242346	Dry_Weapons			\Default Work Unit\Master Audio Bus\Dry Mix\Weapons\Dry_Weapons	
+
+Effect plug-ins	ID	Name	Type				Notes
+	616340570	Project Acoustics Mixer (Custom)	Project Acoustics Mixer			
+	2891462749	Room_Medium_High_Absorbtion	Wwise RoomVerb			
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+	4230635974	Default_Motion_Device	Wwise Motion			
+

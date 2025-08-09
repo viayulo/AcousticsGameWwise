@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}" SchemaVersion="94">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{EC8BD03B-D99D-48A3-9F55-E9D7DA7F2A4B}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<ReferenceList>
+						<Reference Name="AudioDevice">
+							<ObjectRef Name="System" ID="{14F8FB9A-DAF6-4F84-97E1-607A7547112E}" WorkUnitID="{0E4F6147-78F1-4990-B6CC-396B1445AC4F}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="Dry Mix" ID="{F41A5A66-FB06-4296-9A6E-8EDCB544F5F6}">
+							<ChildrenList>
+								<Bus Name="Footsteps" ID="{5AFDD6A7-80ED-46C2-A58A-E18B205F91D0}">
+									<ChildrenList>
+										<AuxBus Name="Dry_Footsteps" ID="{F2B07FF3-D971-4BB0-B1C2-93A547103717}"/>
+									</ChildrenList>
+								</Bus>
+								<Bus Name="Weapons" ID="{EB9F9273-2BB5-422D-897B-A5FC2007BD88}">
+									<ChildrenList>
+										<AuxBus Name="Dry_Weapons" ID="{E3C17829-C783-425E-9BA8-58B7861BF71E}"/>
+									</ChildrenList>
+								</Bus>
+								<Bus Name="Speech" ID="{474A7CD3-F5A1-42AF-9472-302272A3C54D}">
+									<ChildrenList>
+										<AuxBus Name="Dry_Speech" ID="{C25A9D8D-D8C5-4F89-A9D4-90BC4563CA34}"/>
+									</ChildrenList>
+								</Bus>
+								<Bus Name="Ambiences" ID="{D76ABAE1-1711-4B38-8E1F-2C0FDD3C4F55}">
+									<ChildrenList>
+										<AuxBus Name="Dry_Ambiences" ID="{C6090C00-CDAE-4011-968A-7EAC5843506E}"/>
+									</ChildrenList>
+								</Bus>
+							</ChildrenList>
+						</Bus>
+						<Bus Name="Reverb Mix" ID="{D35A0D50-9C2D-409D-B369-DBF19376618E}">
+							<ChildrenList>
+								<Bus Name="Project Acoustics Bus" ID="{4BFBFA7A-010F-4FF1-8145-8F564424002D}">
+									<Comment>The Project Acoustics mixer plugin will output on this bus. The mixer plugin can be found in the corresponding tab, where you can modify project-wide reverb settings.</Comment>
+									<PropertyList>
+										<Property Name="BusChannelConfig" Type="int32">
+											<ValueList>
+												<Value>12546</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Effect0" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+											<ObjectRef Name="High_Pass_Reverb" ID="{F9627628-0B10-4272-BC30-D4C20423CB38}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+										</Reference>
+										<Reference Name="Mixer">
+											<Custom>
+												<Effect Name="Project Acoustics Mixer (Custom)" ID="{B180D622-5C67-4FD3-BEC3-A4BC7E180C9C}" ShortID="616340570" PluginName="Project Acoustics Mixer" CompanyID="275" PluginID="1" PluginType="6"/>
+											</Custom>
+										</Reference>
+									</ReferenceList>
+								</Bus>
+								<AuxBus Name="GlobalReverb" ID="{EE82D204-5A17-48E8-B2BE-686F83B78596}">
+									<Comment>This is an example global reverb you might route some emitters to instead of Project Acoustics' mixer plugin
+</Comment>
+									<ReferenceList>
+										<Reference Name="Effect0" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+											<ObjectRef Name="Room_Medium_High_Absorbtion" ID="{E22DBBB6-7656-4B93-A28D-C003FD416889}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+										</Reference>
+									</ReferenceList>
+								</AuxBus>
+							</ChildrenList>
+						</Bus>
+					</ChildrenList>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

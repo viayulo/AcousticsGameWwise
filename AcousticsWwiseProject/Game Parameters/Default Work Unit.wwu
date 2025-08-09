@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{36DAA713-B287-4613-92DD-8E016CEC58C0}" SchemaVersion="94">
+	<GameParameters>
+		<WorkUnit Name="Default Work Unit" ID="{36DAA713-B287-4613-92DD-8E016CEC58C0}" PersistMode="Standalone">
+			<ChildrenList>
+				<GameParameter Name="Obstruction" ID="{ED54479F-3553-4025-B117-250CE6AB9EAB}">
+					<PropertyList>
+						<Property Name="BindToBuiltInParam" Type="int16" Value="5"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="Distance" ID="{B74910F3-2B36-4817-AF12-FFC0DC8F8430}">
+					<PropertyList>
+						<Property Name="BindToBuiltInParam" Type="int16" Value="1"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>
