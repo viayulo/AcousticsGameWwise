@@ -2,7 +2,9 @@
 
 > [!IMPORTANT]
 >
-> This project requires `Git LFS` for it to work properly, `ZIP` downloads **might not work**.
+> Please download the sample project from [GitHub Releases](https://github.com/viayulo/AcousticsGameWwise/releases).
+>
+> This project requires `Git LFS` to function properly. Downloading as a ZIP archive may result in missing or broken assets. Note that cloning may fail if GitHub's monthly LFS bandwidth limit is reached.
 
 See [aka.ms/acoustics](https://github.com/viayulo/ProjectAcoustics) for complete documentation.
 
